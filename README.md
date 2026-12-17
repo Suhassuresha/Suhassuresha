@@ -16,7 +16,7 @@ I’m curiosity-driven: I love exploring what intrigues me and turning those ide
 [![ServiceNow](https://img.shields.io/badge/ServiceNow-111827?style=for-the-badge&logo=servicenow&logoColor=7ADBC3)](https://www.servicenow.com/)
 [![AI](https://img.shields.io/badge/-AI-111827?style=for-the-badge)](#ai-in-my-workflow)
 
-[Explore my projects](#selected-projects) · [Visit Cognitive Liberty](https://cognitive-liberty-web.vercel.app/)
+[![Projects](https://img.shields.io/badge/%E2%97%87-Projects-111827?style=for-the-badge&labelColor=111827)](#selected-projects) [![Cognitive Liberty](https://img.shields.io/badge/%E2%86%97-Cognitive_Liberty-111827?style=for-the-badge&labelColor=111827)](https://cognitive-liberty-web.vercel.app/)
 
 </div>
 
@@ -38,15 +38,15 @@ I use AI throughout the build cycle: exploring approaches, turning ideas into pr
 
 <table>
 <tr>
-<td width="50%"><strong>01 · <a href="https://github.com/Suhassuresha/cognitive-liberty-web">Cognitive Liberty</a></strong><br/>Mindful-use tools across a web app and native iPhone app.<br/><a href="https://cognitive-liberty-web.vercel.app/">Open the live web app ↗</a></td>
-<td width="50%"><strong>02 · <a href="https://github.com/Suhassuresha/TicketBoss">TicketBoss</a></strong><br/>A JavaScript reservation API designed to prevent overselling with optimistic concurrency.</td>
+<td width="50%"><strong>01 · <a href="https://github.com/Suhassuresha/cognitive-liberty-web"><img alt="Cognitive Liberty" src="https://img.shields.io/badge/%E2%86%97-Cognitive_Liberty-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>Mindful-use tools across a web app and native iPhone app.<br/><a href="https://cognitive-liberty-web.vercel.app/"><img alt="Live web app" src="https://img.shields.io/badge/%E2%86%97-LIVE_DEMO-111827?style=for-the-badge&amp;labelColor=111827" /></a></td>
+<td width="50%"><strong>02 · <a href="https://github.com/Suhassuresha/TicketBoss"><img alt="TicketBoss" src="https://img.shields.io/badge/%E2%86%97-TicketBoss-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>A JavaScript reservation API designed to prevent overselling with optimistic concurrency.</td>
 </tr>
 <tr>
-<td width="50%"><strong>03 · <a href="https://github.com/Suhassuresha/Support-Agent-Chatbot-for-CDP">CDP Support Agent</a></strong><br/>A Python assistant for how-to questions across four customer data platforms.</td>
-<td width="50%"><strong>04 · <a href="https://github.com/Suhassuresha/Rule-Engine-With-AST">Rule Engine with AST</a></strong><br/>Create, parse, and evaluate user-attribute rules through an abstract syntax tree.</td>
+<td width="50%"><strong>03 · <a href="https://github.com/Suhassuresha/Support-Agent-Chatbot-for-CDP"><img alt="CDP Support Agent" src="https://img.shields.io/badge/%E2%86%97-CDP_Support_Agent-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>A Python assistant for how-to questions across four customer data platforms.</td>
+<td width="50%"><strong>04 · <a href="https://github.com/Suhassuresha/Rule-Engine-With-AST"><img alt="Rule Engine with AST" src="https://img.shields.io/badge/%E2%86%97-Rule_Engine_AST-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>Create, parse, and evaluate user-attribute rules through an abstract syntax tree.</td>
 </tr>
 <tr>
-<td colspan="2"><strong>05 · <a href="https://github.com/Suhassuresha/Real-Time-Data-Processing-System-for-Weather-Monitoring">Weather Monitoring</a></strong><br/>Live weather data, summaries, alerts, and visualizations with a web interface and Python backend.</td>
+<td colspan="2"><strong>05 · <a href="https://github.com/Suhassuresha/Real-Time-Data-Processing-System-for-Weather-Monitoring"><img alt="Weather Monitoring" src="https://img.shields.io/badge/%E2%86%97-Weather_Monitoring-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>Live weather data, summaries, alerts, and visualizations with a web interface and Python backend.</td>
 </tr>
 </table>
 
