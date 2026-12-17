@@ -10,6 +10,17 @@
 </defs>
 <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
 <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<g fill="none" stroke="#67e5ed" stroke-opacity=".18" stroke-width="1.2">
+  <path d="M392 64h88v30h48m-135 166h92v-24h55m-27-83v30h44"/>
+  <path d="M635 48h66v28h43m-61 231h80v-24h42m197 4h53v-25h45"/>
+  <path d="M1062 67h48v20h38m-685 235h74v-18h34"/>
+</g>
+<g fill="#78edf2" fill-opacity=".62">
+  <circle cx="528" cy="94" r="2.4"/><circle cx="492" cy="260" r="2.4"/><circle cx="567" cy="153" r="2.4"/><circle cx="744" cy="76" r="2.4"/><circle cx="805" cy="283" r="2.4"/><circle cx="1148" cy="294" r="2.4"/>
+</g>
+<g fill="#a8bce3" fill-opacity=".24" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9" letter-spacing="2">
+  <text x="395" y="51">AI / UI / API</text><text x="515" y="328">01  10  11  00</text><text x="1015" y="48">SIGNAL / 001</text>
+</g>
 <circle cx="975" cy="120" r="190" fill="url(#orb)" filter="url(#blur)"/>
 <path d="M690 360 1010 0h190v360Z" fill="#645dff" opacity=".08"/>
 <path d="M750 360 1060 0" stroke="url(#glow)" stroke-opacity=".5" stroke-width="1.5"/>
@@ -28,3 +39,4 @@
 <circle cx="1140" cy="298" r="3" fill="#49e7e6"/><circle cx="1155" cy="298" r="3" fill="#8875ff"/><circle cx="1170" cy="298" r="3" fill="#ff69b4"/>
 <rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="#c0cfff" stroke-opacity=".2"/>
 </svg>
+
