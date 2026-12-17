@@ -2,14 +2,16 @@
 
 # Suhas
 
-### Software Developer · iOS · Web · Backend
+### Software Developer · iOS · Web · ServiceNow
 
-I build practical software across mobile, web, and backend systems — from mindful screen-time tools to real-time reservation APIs.
+I build across mobile, web, and platform projects — and enjoy giving them a high-tech look, clear interactions, and a bit of fun.
 
 [![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/swift/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://dev.java/)
+[![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=for-the-badge&logo=servicenow&logoColor=81B5A1)](https://www.servicenow.com/)
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
 
 </div>
 
@@ -36,16 +38,21 @@ A weather data project with daily summaries, alerts, and visualizations.
 
 ---
 
-## What I work with
+## Tech & tools
 
 - **Mobile:** Swift, SwiftUI, iOS
-- **Web:** JavaScript, HTML, CSS
-- **Backend and data:** Python, JavaScript, APIs, concurrency
+- **Web & UI:** React, JavaScript, HTML, CSS
+- **Platform:** ServiceNow
+- **Languages & backend:** Java, Python, APIs, concurrency
+
+## Design approach
+
+I like building interfaces that feel polished, high-tech, and enjoyable to use — pairing bold visual ideas with clear, practical interactions.
 
 ---
 
 <div align="center">
 
-*Thoughtful software. Clear interfaces. Useful systems.*
+*Useful software, thoughtful design, and room to play.*
 
 </div>
