@@ -14,7 +14,7 @@ I’m curiosity-driven: I love exploring what intrigues me and turning those ide
 [![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=F3B45F)](https://dev.java/)
 [![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=88C9FF)](https://www.python.org/)
 [![ServiceNow](https://img.shields.io/badge/ServiceNow-111827?style=for-the-badge&logo=servicenow&logoColor=7ADBC3)](https://www.servicenow.com/)
-[![AI](https://img.shields.io/badge/-AI-6F62FF?style=for-the-badge)](#ai-in-my-workflow)
+[![AI](https://img.shields.io/badge/-AI-111827?style=for-the-badge)](#ai-in-my-workflow)
 
 [Explore my projects](#selected-projects) · [Visit Cognitive Liberty](https://cognitive-liberty-web.vercel.app/)
 
