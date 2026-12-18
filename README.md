@@ -48,6 +48,9 @@ I use AI throughout the build cycle: exploring approaches, turning ideas into pr
 <tr>
 <td colspan="2"><strong>05 · <a href="https://github.com/Suhassuresha/Real-Time-Data-Processing-System-for-Weather-Monitoring"><img alt="Weather Monitoring" src="https://img.shields.io/badge/%E2%86%97-Weather_Monitoring-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>Live weather data, summaries, alerts, and visualizations with a web interface and Python backend.</td>
 </tr>
+<tr>
+<td colspan="2"><strong>06 · <a href="https://github.com/Suhassuresha/Musify-main-app"><img alt="Musify" src="https://img.shields.io/badge/%E2%86%97-Musify-111827?style=for-the-badge&amp;labelColor=111827" /></a></strong><br/>A React micro-frontend demo pairing a role-aware host app with a separately deployed music library.</td>
+</tr>
 </table>
 
 ## Current toolkit
